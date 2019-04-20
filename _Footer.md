@@ -1,0 +1,1 @@
+With this sample you'll learn how to create automate testing using jmeter
