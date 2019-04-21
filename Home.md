@@ -8,3 +8,6 @@ In this page you can read the full details to [install requirements](https://git
 
 # Setup environment
 In order to setup the environment it's necessary follow this [steps](https://github.com/jmeter-samples/permutapps/wiki/Setup)
+
+# Training resources:
+In this [page](https://github.com/jmeter-samples/permutapps/wiki/Trainning) you can find a list of [training resources links](https://github.com/jmeter-samples/permutapps/wiki/Trainning) related with testing
