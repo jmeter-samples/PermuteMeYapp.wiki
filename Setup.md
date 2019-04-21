@@ -1,4 +1,4 @@
-# Setup Guide
+# Guide
 Follow the bellow steps to setup your enviroment:
 1. Create a fork from the repository [jmeter-samples/permutapps](https://github.com/jmeter-samples/permutapps). In this link you can find how a [guide to learn fork repositories](https://help.github.com/en/articles/fork-a-repo)
 2. Clone your forked repository : 
