@@ -1,4 +1,4 @@
-# Tutorials Resources
+# External Tutorials Resources
 Here we have a list of useful tutorials related with different topics in this repository
 
 Git articles:
