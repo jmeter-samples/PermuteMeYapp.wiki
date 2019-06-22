@@ -8,5 +8,5 @@ Git tutorial articles:
 Jmeter tutorial:
 * [Jmeter Introduction](https://www.guru99.com/introduction-to-jmeter.html)
 
-Lear more about Testing in :
+Learn more about Testing in :
 * [Test plan](https://www.wikihow.com/Write-a-Test-Plan)
